@@ -47,6 +47,7 @@ json
     "level": "B1"
   }
 ]
+
 5. Інструкція запуску аналізу в Colab
 Відкрийте Google Colab і завантажте або відкрийте ноутбук WW_Nb_Analysis_v01_2026-12-08.ipynb з папки 05_Код_і_Colab на Google Drive (або з гілки репозиторію в GitHub).
 Запустіть першу комірку для підключення Google Drive (drive.mount('/content/drive')) і підтвердьте доступ до акаунта.
